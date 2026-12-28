@@ -2,25 +2,27 @@
 <!--          HEADER                -->
 <!-- ============================== -->
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=220&color=ff5fa2,ffc371,4facfe&section=header&text=Rayane%20Pereira&fontSize=45&fontColor=ffffff&animation=fadeIn&fontAlignY=35"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0a2a66,50:1f5fd6,100:4facfe&section=header&text=Rayane%20Pereira&fontSize=45&fontColor=ffffff&animation=fadeIn&fontAlignY=35"/>
 
 <p align="center">
-<img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=600&size=24&duration=3500&pause=1200&color=BE9B88&center=true&vCenter=true&width=900&lines=Software+Engineering+Student;Data+Engineering+Enthusiast;42+São+Paulo+Cadet;Python+%7C+AWS+%7C+C+%7C+SQL;Always+Learning+Something+New+%F0%9F%9A%80"/>
+<img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=600&size=24&duration=3500&pause=1200&color=1F5FD6&center=true&vCenter=true&width=900&lines=Backend+Developer+%7C+TypeScript+%26+Node.js;Ruby+on+Rails+%7C+Java+%7C+Python;Applied+AI+%7C+Agents+%7C+Automations;Google+AI+Student+Ambassador;42+S%C3%A3o+Paulo+Cadet;Always+Learning+Something+New+%F0%9F%9A%80"/>
 </p>
 
 ---
 
 # 👋 Hello, I'm Rayane Pereira!
 
-💻 Software Engineering Student
+💻 Backend Developer working in tech since 2022
 
 📍 São Paulo, Brazil 🇧🇷
 
-☁️ Passionate about Data Engineering, Cloud Computing and Artificial Intelligence.
+🤖 I build **AI agents, bots and automations** with LLMs, and I use AI assistants every day to write, review and test code.
 
-🚀 Currently studying at **42 São Paulo**, building projects with **C**, while expanding my knowledge in **Python**, **AWS**, **Data Engineering** and **Software Development**.
+☁️ Data Engineering experience at **Itaú Unibanco** (Python, PySpark, SQL, AWS) and backend experience with **PHP/Laravel**, **Java/Spring Boot**, **TypeScript/Node.js** and **Ruby on Rails**.
 
-🌱 I believe technology has the power to transform people's lives and I love creating solutions that combine creativity with programming.
+🌟 **Google AI Student Ambassador**: I test new Gemini features and share feedback with the Google team.
+
+🚀 Currently at **42 São Paulo**, sharpening low-level skills in **C**.
 
 ---
 
@@ -32,28 +34,30 @@ Name: Rayane Pereira
 Location:
   São Paulo - Brazil
 
+Experience:
+  - Google AI Student Ambassador
+  - Britvic | S&OP Intern
+  - Itaú Unibanco | Junior Data Engineer
+  - Globo Leilões | Tech Assistant (PHP/Laravel)
+  - Generation Brasil | Full Stack Java Developer
+
 Education:
-  - Software Engineering
-  - Artificial Intelligence
+  - Information Technology (UNIVESP) - completed
+  - Systems Analysis and Development (Descomplica) - completed
+  - Software Engineering (42 São Paulo)
+  - Artificial Intelligence and Machine Learning
   - Economics
 
 Current Focus:
-  - Data Engineering
-  - Backend Development
-  - AWS Cloud
-  - Algorithms
+  - Backend Development (TypeScript/Node.js, Ruby on Rails)
+  - Applied AI (agents, tool use, MCP, LLM APIs)
+  - Automations and bots (n8n, Make, Slack)
+  - Data Engineering and AWS Cloud
   - System Design
 
-Learning:
-  - C
-  - Python
-  - SQL
-  - AWS
-  - Linux
-
 Dream:
-  Become a Data Engineer and build technologies
-  that positively impact millions of people.
+  Build technologies that positively impact millions of people,
+  with AI at the core.
 ```
 
 ---
@@ -190,8 +194,12 @@ Learning
 
 <p align="center">
 
-<a href="https://www.linkedin.com/in/rayanepereirap-desenvolvedorjava/">
+<a href="https://www.linkedin.com/in/rayanepereirap-devdados/">
 <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+
+<a href="mailto:rayanepereira547@gmail.com">
+<img src="https://img.shields.io/badge/Gmail-1F5FD6?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 
 <a href="https://www.instagram.com/r4yy4n3_/">
@@ -212,11 +220,75 @@ Learning
 
 # 💻 Tech Stack
 
-## 👨‍💻 Languages
+## 👩‍💻 Languages
 
 <p>
 
-<img src="https://skillicons.dev/icons?i=c,python,java,javascript,php,bash"/>
+<img src="https://skillicons.dev/icons?i=ts,js,py,ruby,java,c,php,bash"/>
+
+</p>
+
+---
+
+## 🛠 Backend
+
+<p>
+
+<img src="https://skillicons.dev/icons?i=nodejs,express,rails,spring,laravel"/>
+
+</p>
+
+---
+
+## 🤖 Applied AI & Automations
+
+<p>
+
+<img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white"/>
+<img src="https://img.shields.io/badge/Gemini-1F5FD6?style=for-the-badge&logo=googlegemini&logoColor=white"/>
+<img src="https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white"/>
+<img src="https://img.shields.io/badge/Vertex_AI-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white"/>
+<img src="https://img.shields.io/badge/Cursor-000000?style=for-the-badge&logo=cursor&logoColor=white"/>
+<img src="https://img.shields.io/badge/GitHub_Copilot-24292F?style=for-the-badge&logo=githubcopilot&logoColor=white"/>
+<img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white"/>
+<img src="https://img.shields.io/badge/Make-6D00CC?style=for-the-badge&logo=make&logoColor=white"/>
+<img src="https://img.shields.io/badge/MCP-0A2A66?style=for-the-badge&logoColor=white"/>
+<img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white"/>
+
+</p>
+
+---
+
+## 🗄 Databases & Messaging
+
+<p>
+
+<img src="https://skillicons.dev/icons?i=postgres,mysql,sqlite,redis,kafka"/>
+
+<img src="https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white"/>
+
+</p>
+
+---
+
+## 📊 Data Engineering
+
+<p>
+
+<img src="https://img.shields.io/badge/Apache_Spark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white"/>
+<img src="https://img.shields.io/badge/Airflow-017CEE?style=for-the-badge&logo=apacheairflow&logoColor=white"/>
+<img src="https://img.shields.io/badge/Databricks-FF3621?style=for-the-badge&logo=databricks&logoColor=white"/>
+<img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black"/>
+
+</p>
+
+---
+
+## ☁ Cloud & DevOps
+
+<p>
+
+<img src="https://skillicons.dev/icons?i=aws,gcp,docker,kubernetes,terraform,githubactions"/>
 
 </p>
 
@@ -227,38 +299,6 @@ Learning
 <p>
 
 <img src="https://skillicons.dev/icons?i=html,css,bootstrap,react,vue"/>
-
-</p>
-
----
-
-## 🛠 Backend
-
-<p>
-
-<img src="https://skillicons.dev/icons?i=nodejs,laravel"/>
-
-</p>
-
----
-
-## 🗄 Databases
-
-<p>
-
-<img src="https://skillicons.dev/icons?i=mysql,sqlite"/>
-
-<img src="https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white"/>
-
-</p>
-
----
-
-## ☁ Cloud
-
-<p>
-
-<img src="https://skillicons.dev/icons?i=aws"/>
 
 </p>
 
@@ -282,7 +322,7 @@ Learning
 
 <p>
 
-<img src="https://skillicons.dev/icons?i=git,github,linux,vscode"/>
+<img src="https://skillicons.dev/icons?i=git,github,linux,vscode,postman"/>
 
 <img src="https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white"/>
 
@@ -290,36 +330,32 @@ Learning
 
 <img src="https://img.shields.io/badge/Trello-026AA7?style=for-the-badge&logo=trello&logoColor=white"/>
 
+<img src="https://img.shields.io/badge/Slack-4A154B?style=for-the-badge&logo=slack&logoColor=white"/>
+
 </p>
 
 ---
 
 # 🚀 Featured Projects
 
-| Project | Description |
-|----------|-------------|
-| **ft_printf** | Recreation of the C printf function using variadic arguments. |
-| **push_swap** | Sorting algorithm project using two stacks with optimized operations. |
-| **Pixel Art Generator** | Pixel Art application built with JavaScript, HTML and CSS. |
-| **Calculator Python** | Python calculator project for practicing programming logic. |
+| Project | Description | Stack |
+|----------|-------------|-------|
+| **Backoffice AI Agent** *(in progress)* | Backoffice system with an AI agent that answers questions about orders and logistics through Slack, using tool use and MCP. | TypeScript, Node.js, Ruby on Rails, PostgreSQL, Redis, Docker |
+| **AI Automations** | n8n and Make workflows integrating REST APIs, webhooks and LLMs to eliminate manual processes. | n8n, Make, Python, LLM APIs |
+| **ft_printf** | Recreation of the C printf function using variadic arguments. | C |
+| **push_swap** | Sorting algorithm project using two stacks with optimized operations. | C |
+| **Pixel Art Generator** | Pixel Art application built with JavaScript, HTML and CSS. | JavaScript |
+| **Calculator Python** | Python calculator project for practicing programming logic. | Python |
 
 ---
 
 # 🌱 Currently Learning
 
-- C Programming
-
-- Algorithms
-
-- Data Structures
-
-- Linux
-
-- AWS
-
+- Model Context Protocol (MCP) and multi-agent systems
+- Async jobs and queues (Sidekiq, BullMQ)
 - System Design
-
-- Data Engineering
+- C, Algorithms and Data Structures
+- Golang
 
 ---
 
@@ -327,15 +363,15 @@ Learning
 
 <p align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=RayPereiraP&show_icons=true&theme=blue-green&count_private=true"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=RayPereiraP&show_icons=true&theme=tokyonight&count_private=true"/>
 
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=RayPereiraP&layout=compact&theme=blue-green"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=RayPereiraP&layout=compact&theme=tokyonight"/>
 
 </p>
 
 <p align="center">
 
-<img height="170" src="https://github-readme-streak-stats.herokuapp.com/?user=RayPereiraP&theme=blue-green"/>
+<img height="170" src="https://github-readme-streak-stats.herokuapp.com/?user=RayPereiraP&theme=tokyonight"/>
 
 </p>
 
@@ -345,7 +381,7 @@ Learning
 
 <p align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=RayPereiraP&bg_color=0d1117&color=be9b88&line=be9b88&point=be9b88&area=true&hide_border=true"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=RayPereiraP&bg_color=0d1117&color=4facfe&line=1f5fd6&point=4facfe&area=true&hide_border=true"/>
 
 </p>
 
@@ -379,7 +415,7 @@ Learning
 
 <p align="center">
 
-<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical"/>
+<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight"/>
 
 </p>
 
@@ -399,17 +435,17 @@ Learning
 
 <p align="center">
 
-<img src="https://visitcount.itsvg.in/api?id=RayPereiraP&icon=5&color=6"/>
+<img src="https://visitcount.itsvg.in/api?id=RayPereiraP&icon=5&color=1"/>
 
 </p>
 
 ---
 
-# 🎯 2026 Goals
+# 🎯 2027 Goals
 
-✅ Improve my C skills
+✅ Ship AI agents and automations that save hours of manual work
 
-✅ Master Data Engineering
+✅ Master TypeScript/Node.js and Ruby on Rails backends
 
 ✅ Build amazing Open Source projects
 
@@ -425,4 +461,4 @@ Learning
 
 </p>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=220&color=4facfe,ffc371,ff5fa2&section=footer"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:4facfe,50:1f5fd6,100:0a2a66&section=footer"/>
